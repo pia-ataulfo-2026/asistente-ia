@@ -1,0 +1,15 @@
+# Secretos: NUNCA al repositorio
+.env
+.streamlit/secrets.toml
+
+# Entorno virtual y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
